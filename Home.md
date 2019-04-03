@@ -6,12 +6,12 @@ BGSTrans Portable е програма за трансформиране на к�
 
 ## Изтегляне и инсталиране
 
-За да се инсталира като преносима програма, файлът `bgstrans_4_2.zip` трябва да се постави предварително в една директория заедно с `BGSTransPortable_4.2_Dev_Test_X_online.paf.exe`, след което последният да се стартира.
+За да се инсталира като преносима програма, файлът `bgstransfiles.zip` трябва да се постави предварително в една директория заедно с `BGSTransPortable_4.5_Dev_Test_X_online.paf.exe`, след което последният да се стартира. Поддържат се 32 и 64 битовите версии.
 
-* [Изтегляне](http://www.cadastre.bg/content/programa-za-transformaciya-na-koordinati) на `bgstrans_4_2.zip` от официалният сайт на АГКК
-* [Изтегляне](../releases/latest) на `BGSTransPortable_4.2_Dev_Test_X_online.paf.exe`
+* [Изтегляне](http://www.cadastre.bg/content/programa-za-transformaciya-na-koordinati) на `bgstransfiles.zip` от официалният сайт на АГКК
+* [Изтегляне](../releases/latest) на `BGSTransPortable_4.5_Dev_Test_X_online.paf.exe`
 
-> :warning: Инсталацията ще се извърши успешно, само ако файлът `bgstrans_4_2.zip` отговаря на някоя от контролните суми
+> :warning: Инсталацията ще се извърши успешно, само ако файлът `bgstransfiles.zip` отговаря на някоя от контролните суми
 
 ## Контролни суми
 
@@ -19,11 +19,11 @@ BGSTrans Portable е програма за трансформиране на к�
 
 | Алгоритъм | Контролна сума |
 | --- | --- |
-|  CRC-32 | 2a5b04b0 |
-|     MD5 | 3fd21e4e51d49efd96fc0d2bb5b70b4b |
-|   SHA-1 | c9522ffbd368988591b9274c45e9bcb7be7a0d2c7 |
-| SHA-256 | 8e64c1f80168721bb068536c90ab1b576bb4c9e848fff858faf82a1821f6d1ec |
-|SHA3-256 | edec0baffe59ad136d16ac6fa158eb3936786f9bc7d3cf972af3767243a890c4 |
+|  CRC-32 | 736c1765 |
+|     MD5 | 338e4da025f57230d9f8c20960681a11 |
+|   SHA-1 | 40f763696b542672119514e684569ce57feb0f5c |
+| SHA-256 | ffc6da41a32b41e870c97f09c8e8009616d5edb6fa13d01e20baa3a9ebcde1f0 |
+|SHA3-256 | 3164c713f0a049518a363f8a1577c1bbf301b56157b8b47e8415cb4320edd037 |
 
 ***
 
